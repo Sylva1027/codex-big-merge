@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Big Merge"
+  short_description: "Hand off parallel PRs and verify the combined result"
+  default_prompt: "Use $codex-big-merge to check how these PRs work together before merging."
