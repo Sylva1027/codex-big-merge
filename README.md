@@ -2,9 +2,11 @@
 
 [简体中文](README.zh-CN.md) · [Download ZIP](https://github.com/Sylva1027/codex-big-merge/releases/latest/download/codex-big-merge.zip)
 
-**Develop in parallel. Let one Codex session handle the merge.**
+**Let AI work in parallel. Save CI capacity and spend less time in the queue.**
 
-This skill helps Codex test pull requests together before merging, catching problems that individual tests can miss. It reuses valid checks to avoid running the same CI jobs twice.
+Several Codex sessions write code at the same time. One session checks that the changes work together before merging the pull requests.
+
+Waiting for a macOS CI runner? If each merge triggers one macOS build and your repo allows 5 PRs to land in a single merge, the number of post-merge builds in the queue drops **from 5 to 1**. Required checks on each PR still run.
 
 ## Install
 

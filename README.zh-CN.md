@@ -2,9 +2,11 @@
 
 [English](README.md) · [下载安装包](https://github.com/Sylva1027/codex-big-merge/releases/latest/download/codex-big-merge.zip)
 
-**多个 Codex 会话并行开发，一个会话负责合并。**
+**用 AI 并行开发，节省 CI 资源和排队时间。**
 
-几个 PR 单独测试都通过，合在一起却可能出错。这个技能让 Codex 在合并前一起测试，并复用仍然有效的检查结果，少跑重复的 CI。
+让多个 Codex 会话同时写代码，再由一个会话把几个 PR 放在一起测试，确认功能正常后再合并。
+
+还在排队等 macOS CI Runner？如果每次合并都触发一次 macOS 构建，仓库又允许把 5 个 PR 一次合入主分支，合并后需要排队的构建就能从 **5 次减到 1 次**。每个 PR 的必需检查照常跑。
 
 ## 安装
 
